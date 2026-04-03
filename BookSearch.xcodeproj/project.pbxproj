@@ -16,6 +16,16 @@
 			path = BookSearch;
 			sourceTree = "<group>";
 		};
+		0CFFB1772F8054F5001F1FED /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0CFFB1802F8055C3001F1FED /* ViewModels */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,16 +43,18 @@
 			isa = PBXGroup;
 			children = (
 				0CFFB1692F805092001F1FED /* BookSearch */,
-				0CFFB1682F805092001F1FED /* Products */,
+				0CFFB1682F805092001F1FED /* models */,
 			);
 			sourceTree = "<group>";
 		};
-		0CFFB1682F805092001F1FED /* Products */ = {
+		0CFFB1682F805092001F1FED /* models */ = {
 			isa = PBXGroup;
 			children = (
+				0CFFB1802F8055C3001F1FED /* ViewModels */,
+				0CFFB1772F8054F5001F1FED /* Services */,
 				0CFFB1672F805092001F1FED /* BookSearch.app */,
 			);
-			name = Products;
+			name = models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +107,7 @@
 			mainGroup = 0CFFB15E2F805092001F1FED;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 0CFFB1682F805092001F1FED /* Products */;
+			productRefGroup = 0CFFB1682F805092001F1FED /* models */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
